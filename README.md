@@ -1,65 +1,57 @@
 # Fintech Dashboard
 
-A modern and responsive Fintech Dashboard website built using HTML5 and CSS3.
+A modern, responsive digital-banking dashboard interface built using **HTML5 and CSS3 only**.
 
-## Project Overview
+## Live Demo
 
-The Fintech Dashboard is a user interface designed to represent a digital banking and financial management platform. It provides a clean dashboard layout where users can view their balance, explore financial activities, and understand income and expenses.
+[View Fintech Dashboard](https://yuvi91827-afk.github.io/fintech-dashboard/)
 
 ## Features
 
-- Modern dark-themed dashboard design
-- Responsive sidebar navigation
-- Available Balance and Total Balance cards
-- Multi-currency selector UI (INR, USD, EUR)
-- Pending and On-Hold balance breakdown
-- Quick Actions section
-- Recent Transactions with status indicators
-- Transaction Details side drawer UI
-- Income vs Expenses grouped bar chart
-- Responsive layouts for desktop, tablet, and mobile
+- Dark-themed banking dashboard UI
+- Responsive sidebar navigation for desktop and mobile
+- Available and total balance cards
+- CSS-only balance visibility toggle
+- Currency selector UI (INR, USD, EUR)
+- Pending and on-hold balance breakdown
+- Quick-action panels for add money, transfers, withdrawals, and bills
+- Recent transactions with status indicators and detail drawers
+- Income vs. expenses chart with CSS-based 6-month / 12-month views
+- Search modal layout (visual prototype; does not query transaction data)
+- Responsive mobile bottom navigation
+- Keyboard focus styling and reduced-motion support
 
-## Technologies Used
+## Technologies
 
 - HTML5
 - CSS3
 - CSS Flexbox
 - CSS Grid
 - CSS Media Queries
+- CSS pseudo-classes and HTML interactive elements
+
+**No JavaScript is used in this project.**
 
 ## Project Structure
 
 ```text
 fintech-dashboard/
-│
 ├── index.html
 ├── style.css
 └── README.md
 ```
 
-## How to Run
+## Run Locally
 
-1. Download or clone this repository.
+1. Clone or download this repository.
 2. Open the project folder in Visual Studio Code.
 3. Open `index.html` in your browser.
-4. For development, you can use the VS Code Live Server extension.
+4. Optionally use the Live Server extension.
 
-## Live Demo
+## Demo Disclaimer
 
-[View Fintech Dashboard](https://yuvi91827-afk.github.io/fintech-dashboard/)
+This is a static frontend portfolio project. All balances, account details, beneficiaries, cards, and transactions are fictional sample data. It does not connect to a bank, process payments, authenticate users, or provide live currency conversion. Some controls are visual or CSS-only demonstrations. Never enter real banking credentials.
 
-## GitHub Repository
+## Built By
 
-[View Source Code](https://github.com/yuvi91827-afk/fintech-dashboard)
-
-## Project Purpose
-
-This project was developed as a first-year BTech CSE (AI & ML) frontend development project to demonstrate HTML5 and CSS3 concepts, responsive web design, Flexbox, CSS Grid, and modern UI/UX principles.
-
-## Note
-
-This is a static frontend demonstration. Financial amounts and transactions are illustrative sample data. Actual payments, live currency conversion, and backend financial operations are not implemented.
-
----
-
-**Developed by Yuvraj Singh**
+**Yuvraj Singh** · B.Tech CSE (AI & ML)
