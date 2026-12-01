@@ -482,3 +482,37 @@ h1, h2, h3 { font-family: 'Montserrat', 'Inter', sans-serif; }
 .chart-panel:has(.month-sep:hover) .net-summary > .summary-sep, .chart-panel:has(.month-sep:focus) .net-summary > .summary-sep,
 .chart-panel:has(.month-oct:hover) .net-summary > .summary-oct, .chart-panel:has(.month-oct:focus) .net-summary > .summary-oct,
 .chart-panel:has(.month-nov:hover) .net-summary > .summary-nov, .chart-panel:has(.month-nov:focus) .net-summary > .summary-nov { display: flex !important; }
+
+/* CSS-only polish: clearer focus, hover, and motion states */
+:where(a, button, input, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid #8ab8fa;
+  outline-offset: 3px;
+}
+.quick-action,
+.transaction-row,
+.nav-link,
+.icon-button,
+.profile-chip,
+.text-link {
+  transition: background-color .18s ease, border-color .18s ease, color .18s ease, transform .18s ease;
+}
+.quick-action:hover { transform: translateY(-2px); }
+.transaction-row:hover { background: rgba(96, 165, 250, .055); }
+.copy-visual {
+  display: inline-grid;
+  width: 25px;
+  height: 25px;
+  place-items: center;
+  border: 1px solid rgba(138, 184, 250, .18);
+  border-radius: 7px;
+  color: #8ab8fa;
+}
+.search-pills span { user-select: none; }
+@media (prefers-reduced-motion: reduce) {
+  :where(*, *::before, *::after) {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
